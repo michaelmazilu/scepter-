@@ -1,0 +1,12 @@
+# Copy to dataset.yaml. Used by scripts/record.sh.
+
+repo_id: seeed_rebot_b601_dm/test
+single_task: "Grab the black cube"
+num_episodes: 5
+episode_time_s: 30
+reset_time_s: 30
+push_to_hub: false
+# resume: true   # uncomment to continue an interrupted run
+
+# Aim for ≥50 episodes (≥10 per location variant) for training quality.
+# Datasets land under ~/.cache/huggingface/lerobot/

@@ -1,0 +1,18 @@
+# Copy to teleop.yaml. Used by scripts/teleoperate.sh and scripts/record.sh.
+
+robot:
+  type: seeed_b601_dm_follower
+
+teleop:
+  type: rebot_arm_102_leader
+  # Flip signs if axes feel inverted during teleop:
+  joint_directions:
+    shoulder_pan: -1
+    shoulder_lift: -1
+    elbow_flex: 1
+    wrist_flex: 1
+    wrist_yaw: 1
+    wrist_roll: -1
+    gripper: -4
+
+display_data: true

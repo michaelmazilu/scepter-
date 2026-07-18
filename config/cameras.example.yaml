@@ -1,0 +1,23 @@
+# Copy to cameras.yaml. Discover indices with:
+#   lerobot-find-cameras opencv
+#   lerobot-find-cameras realsense
+#
+# Prefer direct USB ports (not hubs). Use MJPG for multi-cam bandwidth.
+
+cameras:
+  front:
+    type: opencv
+    index_or_path: 0
+    width: 640
+    height: 480
+    fps: 30
+    fourcc: MJPG
+
+  # Uncomment to add a second camera:
+  # wrist:
+  #   type: opencv
+  #   index_or_path: 2
+  #   width: 640
+  #   height: 480
+  #   fps: 30
+  #   fourcc: MJPG

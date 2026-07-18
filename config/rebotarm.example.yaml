@@ -1,0 +1,12 @@
+# Mirror of vendor/reBotArm_control_py/config/rebotarm.yaml
+# After bootstrap, set hardware in the SDK copy:
+#   vendor/reBotArm_control_py/config/rebotarm.yaml
+#
+# B601-DM (Damiao):
+hardware_yaml: "rebotarm_dm.yaml"
+#
+# B601-RS (RobStride) — switch if needed:
+# hardware_yaml: "rebotarm_rs.yaml"
+#
+# Also set the serial channel in rebotarm_dm.yaml (or rebotarm_rs.yaml):
+#   channel: /dev/ttyACM0

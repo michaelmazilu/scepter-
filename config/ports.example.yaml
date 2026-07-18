@@ -1,0 +1,14 @@
+# Copy to ports.yaml and set values from `lerobot-find-port`.
+# Typical: follower → /dev/ttyACM*, leader → /dev/ttyUSB*
+
+follower:
+  port: /dev/ttyACM0
+  id: follower1
+  can_adapter: damiao   # B601-DM
+
+leader:
+  port: /dev/ttyUSB0
+  id: rebot_arm_102_leader
+
+# Also update the SDK channel after cloning:
+#   vendor/reBotArm_control_py/config/rebotarm_dm.yaml → channel
